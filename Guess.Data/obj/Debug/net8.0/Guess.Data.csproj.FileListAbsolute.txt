@@ -1,0 +1,14 @@
+D:\Gueess_Number_Task\Guess.Data\bin\Debug\net8.0\Guess.Data.deps.json
+D:\Gueess_Number_Task\Guess.Data\bin\Debug\net8.0\Guess.Data.runtimeconfig.json
+D:\Gueess_Number_Task\Guess.Data\bin\Debug\net8.0\Guess.Data.dll
+D:\Gueess_Number_Task\Guess.Data\bin\Debug\net8.0\Guess.Data.pdb
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.csproj.AssemblyReference.cache
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.AssemblyInfoInputs.cache
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.AssemblyInfo.cs
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.csproj.CoreCompileInputs.cache
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.dll
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\refint\Guess.Data.dll
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.pdb
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\Guess.Data.genruntimeconfig.cache
+D:\Gueess_Number_Task\Guess.Data\obj\Debug\net8.0\ref\Guess.Data.dll

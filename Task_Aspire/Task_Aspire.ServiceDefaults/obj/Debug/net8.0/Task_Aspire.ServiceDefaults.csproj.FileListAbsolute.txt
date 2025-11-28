@@ -1,0 +1,12 @@
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\bin\Debug\net8.0\Task_Aspire.ServiceDefaults.deps.json
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\bin\Debug\net8.0\Task_Aspire.ServiceDefaults.dll
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\bin\Debug\net8.0\Task_Aspire.ServiceDefaults.pdb
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.csproj.AssemblyReference.cache
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.AssemblyInfoInputs.cache
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.AssemblyInfo.cs
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.csproj.CoreCompileInputs.cache
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.dll
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\refint\Task_Aspire.ServiceDefaults.dll
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\Task_Aspire.ServiceDefaults.pdb
+D:\Gueess_Number_Task\Task_Aspire\Task_Aspire.ServiceDefaults\obj\Debug\net8.0\ref\Task_Aspire.ServiceDefaults.dll

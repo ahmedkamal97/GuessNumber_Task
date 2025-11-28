@@ -1,0 +1,66 @@
+[
+  {
+    "ContainingType": "BFF.API.Controllers.BffController",
+    "Method": "Guess",
+    "RelativePath": "api/Bff/guess",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "guess",
+        "Type": "BFF.API.GuessDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BFF.API.Controllers.BffController",
+    "Method": "Login",
+    "RelativePath": "api/Bff/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "BFF.API.UserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BFF.API.Controllers.BffController",
+    "Method": "Register",
+    "RelativePath": "api/Bff/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "BFF.API.UserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BFF.API.Controllers.BffController",
+    "Method": "StartGame",
+    "RelativePath": "api/Bff/start-game",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

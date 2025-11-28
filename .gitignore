@@ -1,18 +1,9 @@
-﻿# Build & bin folders
-bin/
-obj/
-out/
+﻿
 
 # Visual Studio / Rider / VS Code files
 .vs/
 .vscode/
 .idea/
-
-# User-specific files
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
 
 # Rider
 *.iml
@@ -37,11 +28,6 @@ artifacts/
 *.publish.xml
 *.deploy.json
 
-# ASP.NET / Web API specifics
-appsettings*.json
-secrets.json
-wwwroot/
-node_modules/
 
 # Dotnet Core / CLI
 *.dotCover
